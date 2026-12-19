@@ -26,10 +26,10 @@ export default function Header({ theme, onToggleTheme }) {
 
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-bg/95 backdrop-blur">
-      <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:gap-4 sm:px-5 md:px-8">
-        <Link to={onHome ? '#top' : '/'} aria-label={t('nav.home')} className="flex items-center gap-2.5" onClick={close}>
+      <div className="mx-auto flex max-w-7xl items-center gap-2 px-3 py-3 xs:gap-3 xs:px-4 sm:gap-4 sm:px-5 md:px-8">
+        <Link to={onHome ? '#top' : '/'} aria-label={t('nav.home')} className="flex items-center gap-2 xs:gap-2.5" onClick={close}>
           <StarMark size={34} front="var(--fg)" dot="var(--color-saffron)" />
-          <span className="font-display text-[15px] font-extrabold whitespace-nowrap uppercase xs:text-lg sm:text-xl">OKY WebCraft</span>
+          <span className="font-display text-[14px] font-extrabold whitespace-nowrap uppercase xs:text-lg sm:text-xl">OKY WebCraft</span>
         </Link>
 
         <nav aria-label={t('nav.sections')} className="mx-auto hidden lg:block">
