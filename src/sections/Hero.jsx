@@ -25,7 +25,7 @@ const tile = 'tile-in aspect-square overflow-hidden rounded-md'
 
 export default function Hero() {
   const { t } = useTranslation()
-  const label = 'font-display text-xl leading-none font-extrabold sm:text-2xl'
+  const label = 'font-display text-base leading-none font-extrabold xs:text-lg sm:text-2xl'
   return (
     <section id="top" aria-labelledby="hero-title" className="mx-auto max-w-7xl px-5 pt-14 pb-16 md:px-8 md:pt-20 md:pb-20">
       <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-12">
@@ -52,7 +52,7 @@ export default function Hero() {
           <div className={tile} style={{ '--i': 1 }}>
             <WorkImage image={HERO_IMAGES.coffee} alt="" eager sizes="(min-width: 1024px) 200px, 33vw" className="size-full object-cover" />
           </div>
-          <div className={`${tile} flex items-end bg-saffron p-4 text-ink`} style={{ '--i': 2 }}>
+          <div className={`${tile} flex items-end bg-saffron p-3 text-ink sm:p-4`} style={{ '--i': 2 }}>
             <span className={label}>{t('hero.tileWeb')}</span>
           </div>
           <div className={tile} style={{ '--i': 3 }}>
@@ -64,13 +64,13 @@ export default function Hero() {
           <div className={tile} style={{ '--i': 5 }}>
             <WorkImage image={HERO_IMAGES.smartpath} alt="" eager sizes="(min-width: 1024px) 200px, 33vw" className="size-full object-cover object-[30%_center]" />
           </div>
-          <div className={`${tile} flex items-end bg-tile p-4 text-ink`} style={{ '--i': 6 }}>
+          <div className={`${tile} flex items-end bg-tile p-3 text-ink sm:p-4`} style={{ '--i': 6 }}>
             <span className={label}>{t('hero.tileVideo')}</span>
           </div>
           <div className={tile} style={{ '--i': 7 }}>
             <WorkImage image={HERO_IMAGES.logo} alt="" sizes="(min-width: 1024px) 200px, 33vw" className="size-full object-cover" />
           </div>
-          <div className={`${tile} flex items-end bg-ink p-4 text-saffron`} style={{ '--i': 8 }}>
+          <div className={`${tile} flex items-end bg-ink p-3 text-saffron sm:p-4`} style={{ '--i': 8 }}>
             <span className={label}>{t('hero.tileBrand')}</span>
           </div>
         </div>

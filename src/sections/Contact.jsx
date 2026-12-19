@@ -131,7 +131,7 @@ export default function Contact() {
             </Field>
           </div>
           {/* Honeypot: hidden from people, bots fill it in */}
-          <div aria-hidden="true" className="absolute -start-[9999px] h-px w-px overflow-hidden">
+          <div aria-hidden="true" className="sr-only">
             <label htmlFor="contact-gotcha">Leave this empty</label>
             <input id="contact-gotcha" name="_gotcha" tabIndex={-1} autoComplete="off" value={values._gotcha} onChange={update} />
           </div>

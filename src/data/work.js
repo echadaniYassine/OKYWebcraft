@@ -28,7 +28,7 @@ const img = (small, large) => ({ src: large, srcSet: `${small} 480w, ${large} 96
 /* Real studio pieces, plus two studio samples for services with no published work yet. */
 export const WORK = [
   { id: 'smartpath', category: 'web', sample: false, image: img(smartpath480, smartpath960), position: 'left center' },
-  { id: 'riad', category: 'web', sample: true, image: img(riad480, riad960), position: 'center' },
+  { id: 'riad', category: 'web', sample: true, image: img(riad480, riad960), position: 'left center' },
   { id: 'reel', category: 'video', sample: true, image: img(reel480, reel960), position: 'center' },
   { id: 'rimberio', category: 'brand', sample: false, image: img(rimberio480, rimberio960), position: 'top' },
   { id: 'rime', category: 'brand', sample: false, image: img(rime480, rime960), position: 'top' },

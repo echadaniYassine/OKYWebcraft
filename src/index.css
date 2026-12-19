@@ -98,3 +98,19 @@
   animation: tile-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
   animation-delay: calc(var(--i, 0) * 70ms);
 }
+
+/* Arabic: Syne has no Arabic glyphs, so headings fall back to Plex Arabic.
+   Give them room to breathe and never space letters, which breaks joining. */
+:lang(ar) {
+  letter-spacing: 0 !important;
+}
+:lang(ar) *,
+:lang(ar) .font-display {
+  letter-spacing: 0 !important;
+}
+:lang(ar) h1,
+:lang(ar) h2,
+:lang(ar) h3,
+:lang(ar) .font-display {
+  line-height: 1.35;
+}
