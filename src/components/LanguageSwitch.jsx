@@ -12,7 +12,7 @@ export default function LanguageSwitch({ className = '' }) {
             key={lang.code}
             type="button"
             lang={lang.code}
-            aria-label={lang.name}
+            aria-label={`${lang.label} · ${lang.name}`}
             aria-pressed={current}
             onClick={() => i18n.changeLanguage(lang.code)}
             className={`min-h-9 min-w-9 rounded-lg px-2.5 text-sm font-semibold transition-colors ${

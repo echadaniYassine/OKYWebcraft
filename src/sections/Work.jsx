@@ -65,7 +65,7 @@ function WorkCard({ item, onOpen, wide }) {
   const copy = t(`work.items.${item.id}`)
   return (
     <li className={wide ? 'sm:col-span-2' : ''}>
-      <button type="button" onClick={() => onOpen(item)} className="group block w-full text-start" aria-label={t('work.open', { name: copy.title })}>
+      <button type="button" onClick={() => onOpen(item)} className="group block w-full text-start">
         <div className="relative overflow-hidden rounded-md bg-surface">
           <WorkImage
             image={item.image}

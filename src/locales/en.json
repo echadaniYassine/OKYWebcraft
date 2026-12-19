@@ -44,28 +44,46 @@
         "title": "Websites and stores",
         "text": "Business sites, landing pages, WooCommerce or Shopify stores, and custom web apps.",
         "for": "Shops, clinics, restaurants and services that need a clear site or want to sell online.",
-        "includes": ["Business websites", "Landing pages", "WooCommerce or Shopify stores", "Web apps in React or Laravel"]
+        "includes": [
+          "Business websites",
+          "Landing pages",
+          "WooCommerce or Shopify stores",
+          "Web apps in React or Laravel"
+        ]
       },
       {
         "id": "design",
         "title": "Brand and design",
         "text": "Logos, visual identities, UI/UX in Figma, and print or social visuals.",
         "for": "New businesses that need a look, and teams planning an app or site.",
-        "includes": ["Logo and identity", "UI/UX design in Figma", "Posters and menus", "Social media visuals"]
+        "includes": [
+          "Logo and identity",
+          "UI/UX design in Figma",
+          "Posters and menus",
+          "Social media visuals"
+        ]
       },
       {
         "id": "video",
         "title": "Video and motion",
         "text": "Short promo clips and reels, edited in Premiere Pro for phones first.",
         "for": "Brands that want to explain what they do in a few seconds on social media.",
-        "includes": ["Promo clips", "Social media reels", "Editing, titles and captions"]
+        "includes": [
+          "Promo clips",
+          "Social media reels",
+          "Editing, titles and captions"
+        ]
       },
       {
         "id": "care",
         "title": "Care and launch",
         "text": "Domain and hosting set-up, speed and SEO basics, maintenance after launch.",
         "for": "Anyone with a site that is slow, out of date, or not online yet.",
-        "includes": ["Domain and hosting set-up", "Speed and SEO basics", "Updates and fixes"]
+        "includes": [
+          "Domain and hosting set-up",
+          "Speed and SEO basics",
+          "Updates and fixes"
+        ]
       }
     ]
   },
@@ -79,30 +97,84 @@
     "poster": "Posters",
     "video": "Video",
     "sample": "Studio sample",
-    "open": "Open {{name}}",
     "close": "Close",
     "items": {
-      "smartpath": { "title": "SmartPath", "kind": "Website", "text": "Website for a business centre: services, booking requests and contact." },
-      "riad": { "title": "Riad Nour", "kind": "Booking site", "text": "A booking page for a small guest house, designed as a studio sample." },
-      "reel": { "title": "Café promo reel", "kind": "Video", "text": "A 15-second vertical promo for a coffee shop, made as a studio sample." },
-      "rimberio": { "title": "Rimberio", "kind": "Brand identity", "text": "Identity for a pizza and burger place: logo, palette, patterns and packaging." },
-      "rime": { "title": "Rime", "kind": "Brand identity", "text": "A calm black and white identity for a fashion label, with type and palette." },
-      "myde": { "title": "Myde", "kind": "Brand identity", "text": "A warm identity with an orange and blue palette and a photo mood board." },
-      "logos": { "title": "Logo studies", "kind": "Logos", "text": "Three logo marks explored in 3D, from round to geometric." },
-      "coffee": { "title": "Cold coffee", "kind": "Poster", "text": "Social poster for a cold coffee drink." },
-      "pasta": { "title": "Pasta menu", "kind": "Poster", "text": "Menu poster with a QR code to order." },
-      "burger": { "title": "Blazing Saddle", "kind": "Poster", "text": "Bold poster for a burger restaurant." }
+      "smartpath": {
+        "title": "SmartPath",
+        "kind": "Website",
+        "text": "Website for a business centre: services, booking requests and contact."
+      },
+      "riad": {
+        "title": "Riad Nour",
+        "kind": "Booking site",
+        "text": "A booking page for a small guest house, designed as a studio sample."
+      },
+      "reel": {
+        "title": "Café promo reel",
+        "kind": "Video",
+        "text": "A 15-second vertical promo for a coffee shop, made as a studio sample."
+      },
+      "rimberio": {
+        "title": "Rimberio",
+        "kind": "Brand identity",
+        "text": "Identity for a pizza and burger place: logo, palette, patterns and packaging."
+      },
+      "rime": {
+        "title": "Rime",
+        "kind": "Brand identity",
+        "text": "A calm black and white identity for a fashion label, with type and palette."
+      },
+      "myde": {
+        "title": "Myde",
+        "kind": "Brand identity",
+        "text": "A warm identity with an orange and blue palette and a photo mood board."
+      },
+      "logos": {
+        "title": "Logo studies",
+        "kind": "Logos",
+        "text": "Three logo marks explored in 3D, from round to geometric."
+      },
+      "coffee": {
+        "title": "Cold coffee",
+        "kind": "Poster",
+        "text": "Social poster for a cold coffee drink."
+      },
+      "pasta": {
+        "title": "Pasta menu",
+        "kind": "Poster",
+        "text": "Menu poster with a QR code to order."
+      },
+      "burger": {
+        "title": "Blazing Saddle",
+        "kind": "Poster",
+        "text": "Bold poster for a burger restaurant."
+      }
     }
   },
   "process": {
     "eyebrow": "Process",
     "title": "Five steps, no surprises.",
     "steps": [
-      { "title": "Discover", "text": "A free call about your goals, your clients and your budget." },
-      { "title": "Design", "text": "Screens or visuals in Figma for you to review and adjust." },
-      { "title": "Build", "text": "Code or final files, shared on a live preview as we go." },
-      { "title": "Launch", "text": "Domain, hosting and analytics set up and tested." },
-      { "title": "Support", "text": "Updates, fixes and small changes after launch." }
+      {
+        "title": "Discover",
+        "text": "A free call about your goals, your clients and your budget."
+      },
+      {
+        "title": "Design",
+        "text": "Screens or visuals in Figma for you to review and adjust."
+      },
+      {
+        "title": "Build",
+        "text": "Code or final files, shared on a live preview as we go."
+      },
+      {
+        "title": "Launch",
+        "text": "Domain, hosting and analytics set up and tested."
+      },
+      {
+        "title": "Support",
+        "text": "Updates, fixes and small changes after launch."
+      }
     ]
   },
   "about": {
@@ -110,8 +182,14 @@
     "title": "One maker, from sketch to launch.",
     "text": "OKY WebCraft is the studio of Yassine Echadani, a full-stack developer from Rabat who works in PHP, Laravel and React and designs in Figma, Photoshop and Premiere. You talk directly to the person who designs and builds your project.",
     "points": [
-      { "title": "Written quotes", "text": "Scope and price agreed before work starts." },
-      { "title": "Yours to keep", "text": "Your domain, code and files stay yours." }
+      {
+        "title": "Written quotes",
+        "text": "Scope and price agreed before work starts."
+      },
+      {
+        "title": "Yours to keep",
+        "text": "Your domain, code and files stay yours."
+      }
     ],
     "languages": "العربية · Français · English",
     "tools": "Tools"
@@ -164,23 +242,91 @@
       "title": "Privacy policy",
       "summary": "In short: we keep what you send us, use it to reply, and delete it when you ask.",
       "sections": [
-        { "id": "collect", "title": "What we collect", "body": ["When you send the contact form, we receive your name, your email address, the service you chose and your message. The site has no accounts and takes no payments."] },
-        { "id": "use", "title": "How we use it", "body": ["We use your details only to answer your message and, if you hire us, to work on your project. We never sell your details or use them for advertising."] },
-        { "id": "services", "title": "Services we use", "body": ["Formspree delivers contact form messages to our email inbox.", "Vercel hosts the site and counts visits with Vercel Web Analytics, which does not use cookies.", "WhatsApp, only if you choose to message us there."] },
-        { "id": "rights", "title": "Your rights", "body": ["You can ask to see, correct or delete your data at any time by writing to okywebcraft@gmail.com."] },
-        { "id": "contact", "title": "Contact", "body": ["OKY WebCraft, Rabat, Morocco. Email: okywebcraft@gmail.com."] }
+        {
+          "id": "collect",
+          "title": "What we collect",
+          "body": [
+            "When you send the contact form, we receive your name, your email address, the service you chose and your message. The site has no accounts and takes no payments."
+          ]
+        },
+        {
+          "id": "use",
+          "title": "How we use it",
+          "body": [
+            "We use your details only to answer your message and, if you hire us, to work on your project. We never sell your details or use them for advertising."
+          ]
+        },
+        {
+          "id": "services",
+          "title": "Services we use",
+          "body": [
+            "Formspree delivers contact form messages to our email inbox.",
+            "Vercel hosts the site and counts visits with Vercel Web Analytics, which does not use cookies.",
+            "WhatsApp, only if you choose to message us there."
+          ]
+        },
+        {
+          "id": "rights",
+          "title": "Your rights",
+          "body": [
+            "You can ask to see, correct or delete your data at any time by writing to okywebcraft@gmail.com."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Contact",
+          "body": [
+            "OKY WebCraft, Rabat, Morocco. Email: okywebcraft@gmail.com."
+          ]
+        }
       ]
     },
     "terms": {
       "title": "Terms of service",
       "summary": "In short: we agree the work in writing first, and you own what you paid for.",
       "sections": [
-        { "id": "scope", "title": "Quotes and scope", "body": ["Every project starts with a written quote that lists the work, the price and the timing. Work outside that quote is agreed separately before it starts."] },
-        { "id": "payment", "title": "Payment", "body": ["Payment terms are written in each quote. Files and access are handed over once the agreed payment is made."] },
-        { "id": "ownership", "title": "Ownership", "body": ["Once paid, the final designs, code and files made for you are yours. Fonts, plugins and photos from other providers keep their own licences."] },
-        { "id": "content", "title": "Your content", "body": ["You confirm that the texts, logos and photos you give us are yours or that you have the right to use them."] },
-        { "id": "liability", "title": "Liability", "body": ["We do our best to keep your site working, but we cannot be responsible for outages of hosting providers or third-party services."] },
-        { "id": "contact", "title": "Contact", "body": ["Questions about these terms: okywebcraft@gmail.com."] }
+        {
+          "id": "scope",
+          "title": "Quotes and scope",
+          "body": [
+            "Every project starts with a written quote that lists the work, the price and the timing. Work outside that quote is agreed separately before it starts."
+          ]
+        },
+        {
+          "id": "payment",
+          "title": "Payment",
+          "body": [
+            "Payment terms are written in each quote. Files and access are handed over once the agreed payment is made."
+          ]
+        },
+        {
+          "id": "ownership",
+          "title": "Ownership",
+          "body": [
+            "Once paid, the final designs, code and files made for you are yours. Fonts, plugins and photos from other providers keep their own licences."
+          ]
+        },
+        {
+          "id": "content",
+          "title": "Your content",
+          "body": [
+            "You confirm that the texts, logos and photos you give us are yours or that you have the right to use them."
+          ]
+        },
+        {
+          "id": "liability",
+          "title": "Liability",
+          "body": [
+            "We do our best to keep your site working, but we cannot be responsible for outages of hosting providers or third-party services."
+          ]
+        },
+        {
+          "id": "contact",
+          "title": "Contact",
+          "body": [
+            "Questions about these terms: okywebcraft@gmail.com."
+          ]
+        }
       ]
     }
   },

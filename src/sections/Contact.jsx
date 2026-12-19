@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { CONTACT, whatsappLink } from '../data/site'
 import { sendContact, validateContact } from '../lib/contact'
-import { MailIcon, PhoneIcon, PinIcon, WhatsAppIcon } from '../components/icons'
+import { AlertIcon, MailIcon, PhoneIcon, PinIcon, WhatsAppIcon } from '../components/icons'
 
 const SERVICES = ['web', 'design', 'video', 'care', 'other']
 const EMPTY = { name: '', email: '', service: 'web', message: '', _gotcha: '' }
@@ -15,7 +15,8 @@ function Field({ id, label, error, children }) {
       </label>
       {children}
       {error && (
-        <p id={`${id}-error`} className="text-sm font-semibold text-henna dark:text-[#ffd9c4]">
+        <p id={`${id}-error`} className="flex items-center gap-1.5 text-sm font-semibold">
+          <AlertIcon width={16} height={16} />
           {error}
         </p>
       )}
@@ -63,7 +64,7 @@ export default function Contact() {
   }
 
   const input =
-    'w-full rounded-xl border-2 border-ink bg-field px-4 py-3.5 text-fg placeholder:text-muted aria-[invalid=true]:border-henna dark:border-line'
+    'w-full rounded-xl border-2 border-ink bg-field px-4 py-3.5 text-fg placeholder:text-muted aria-[invalid=true]:border-henna aria-[invalid=true]:border-dashed dark:border-line dark:aria-[invalid=true]:border-[#ffb38a]'
   const describe = (f) => (errors[f] ? `contact-${f}-error` : undefined)
 
   return (
