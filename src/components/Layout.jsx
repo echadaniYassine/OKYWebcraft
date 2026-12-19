@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router'
 import { useTranslation } from 'react-i18next'
 import { Analytics } from '@vercel/analytics/react'
 import { useTheme } from '../hooks/useTheme'
+import { useSmoothScroll } from '../hooks/useSmoothScroll'
 import Header from './Header'
 import Footer from './Footer'
 
@@ -10,8 +11,11 @@ function ScrollManager() {
   const { pathname, hash } = useLocation()
   useEffect(() => {
     if (hash) {
-      document.getElementById(hash.slice(1))?.scrollIntoView()
+      const el = document.getElementById(hash.slice(1))
+      if (window.__lenis && el) window.__lenis.scrollTo(el, { offset: -80, immediate: true })
+      else el?.scrollIntoView()
     } else {
+      window.__lenis?.scrollTo(0, { immediate: true })
       window.scrollTo(0, 0)
     }
   }, [pathname, hash])
@@ -21,6 +25,7 @@ function ScrollManager() {
 export default function Layout() {
   const { t } = useTranslation()
   const { theme, toggle } = useTheme()
+  useSmoothScroll()
   return (
     <>
       <a
