@@ -14,8 +14,10 @@
     "@fontsource-variable/syne": "^5.3.1",
     "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
+    "i18next": "^27.2.15",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "react-i18next": "^18.0.4",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {

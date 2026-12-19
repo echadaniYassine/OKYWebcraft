@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "title": "OKY WebCraft · Sites web, identités et vidéo à Rabat",
+    "description": "OKY WebCraft est un petit studio à Rabat qui conçoit et développe des sites web, des boutiques en ligne, des identités visuelles et des vidéos courtes pour les petites entreprises."
+  },
+  "nav": {
+    "skip": "Aller au contenu",
+    "home": "OKY WebCraft, retour en haut",
+    "sections": "Sections",
+    "services": "Services",
+    "work": "Réalisations",
+    "process": "Méthode",
+    "about": "À propos",
+    "contact": "Contact",
+    "quote": "Demander un devis",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "language": "Langue",
+    "toDark": "Passer au thème sombre",
+    "toLight": "Passer au thème clair"
+  },
+  "hero": {
+    "eyebrow": "Rabat · Web · Design · Vidéo",
+    "title": "Fait pour le web, pièce par pièce.",
+    "text": "Comme un mur de zellige, un bon site est fait de nombreuses petites pièces posées avec soin. OKY WebCraft conçoit et développe des sites, des boutiques, des identités et des vidéos courtes pour les petites entreprises.",
+    "start": "Lancer un projet",
+    "seeWork": "Voir les réalisations",
+    "tileWeb": "Web",
+    "tileBrand": "Marque",
+    "tileVideo": "Vidéo"
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Ce que fait le studio.",
+    "text": "Ouvrez une ligne pour voir ce qui est inclus et à qui cela s'adresse. Chaque projet commence par un appel gratuit et un devis écrit.",
+    "show": "Afficher les détails de {{name}}",
+    "hide": "Masquer les détails de {{name}}",
+    "goodFor": "Pour qui",
+    "includes": "Ce que vous obtenez",
+    "quote": "Demander un devis",
+    "items": [
+      {
+        "id": "web",
+        "title": "Sites et boutiques",
+        "text": "Sites vitrines, pages d'atterrissage, boutiques WooCommerce ou Shopify et applications web sur mesure.",
+        "for": "Commerces, cabinets, restaurants et services qui veulent un site clair ou vendre en ligne.",
+        "includes": ["Sites vitrines", "Pages d'atterrissage", "Boutiques WooCommerce ou Shopify", "Applications web en React ou Laravel"]
+      },
+      {
+        "id": "design",
+        "title": "Identité et design",
+        "text": "Logos, identités visuelles, UI/UX sur Figma et visuels pour l'impression ou les réseaux.",
+        "for": "Les nouvelles entreprises qui ont besoin d'une image, et les équipes qui préparent une appli ou un site.",
+        "includes": ["Logo et identité", "Design UI/UX sur Figma", "Affiches et menus", "Visuels pour les réseaux sociaux"]
+      },
+      {
+        "id": "video",
+        "title": "Vidéo et motion",
+        "text": "Clips promo courts et reels, montés sur Premiere Pro pour le mobile d'abord.",
+        "for": "Les marques qui veulent expliquer ce qu'elles font en quelques secondes sur les réseaux.",
+        "includes": ["Clips promo", "Reels pour les réseaux", "Montage, titres et sous-titres"]
+      },
+      {
+        "id": "care",
+        "title": "Mise en ligne et suivi",
+        "text": "Nom de domaine et hébergement, vitesse et bases du SEO, maintenance après le lancement.",
+        "for": "Tous ceux dont le site est lent, pas à jour, ou pas encore en ligne.",
+        "includes": ["Domaine et hébergement", "Vitesse et bases du SEO", "Mises à jour et corrections"]
+      }
+    ]
+  },
+  "work": {
+    "eyebrow": "Réalisations",
+    "title": "Des pièces du studio.",
+    "filter": "Filtrer les réalisations",
+    "all": "Tout",
+    "web": "Web",
+    "brand": "Identité",
+    "poster": "Affiches",
+    "video": "Vidéo",
+    "sample": "Exemple du studio",
+    "open": "Ouvrir {{name}}",
+    "close": "Fermer",
+    "items": {
+      "smartpath": { "title": "SmartPath", "kind": "Site web", "text": "Site pour un centre d'affaires : services, demandes de réservation et contact." },
+      "riad": { "title": "Riad Nour", "kind": "Site de réservation", "text": "Une page de réservation pour une petite maison d'hôtes, conçue comme exemple du studio." },
+      "reel": { "title": "Reel promo café", "kind": "Vidéo", "text": "Une vidéo verticale de 15 secondes pour un café, réalisée comme exemple du studio." },
+      "rimberio": { "title": "Rimberio", "kind": "Identité visuelle", "text": "Identité pour une pizzeria-burger : logo, palette, motifs et emballages." },
+      "rime": { "title": "Rime", "kind": "Identité visuelle", "text": "Une identité noir et blanc, sobre, pour une marque de mode, avec typographie et palette." },
+      "myde": { "title": "Myde", "kind": "Identité visuelle", "text": "Une identité chaleureuse, palette orange et bleu, avec planche d'ambiance photo." },
+      "logos": { "title": "Études de logos", "kind": "Logos", "text": "Trois logos explorés en 3D, du rond au géométrique." },
+      "coffee": { "title": "Café glacé", "kind": "Affiche", "text": "Affiche pour les réseaux pour une boisson au café glacé." },
+      "pasta": { "title": "Menu pâtes", "kind": "Affiche", "text": "Affiche menu avec un QR code pour commander." },
+      "burger": { "title": "Blazing Saddle", "kind": "Affiche", "text": "Affiche percutante pour un restaurant de burgers." }
+    }
+  },
+  "process": {
+    "eyebrow": "Méthode",
+    "title": "Cinq étapes, sans surprise.",
+    "steps": [
+      { "title": "Découvrir", "text": "Un appel gratuit sur vos objectifs, vos clients et votre budget." },
+      { "title": "Concevoir", "text": "Des écrans ou visuels sur Figma, à valider et ajuster." },
+      { "title": "Développer", "text": "Le code ou les fichiers finaux, partagés sur un aperçu en ligne." },
+      { "title": "Lancer", "text": "Domaine, hébergement et statistiques installés et testés." },
+      { "title": "Suivre", "text": "Mises à jour, corrections et petits changements après le lancement." }
+    ]
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Une seule personne, de l'esquisse au lancement.",
+    "text": "OKY WebCraft est le studio de Yassine Echadani, développeur full-stack basé à Rabat, qui travaille en PHP, Laravel et React et conçoit sur Figma, Photoshop et Premiere. Vous parlez directement à la personne qui conçoit et développe votre projet.",
+    "points": [
+      { "title": "Devis écrit", "text": "Périmètre et prix validés avant de commencer." },
+      { "title": "À vous", "text": "Votre domaine, votre code et vos fichiers restent les vôtres." }
+    ],
+    "languages": "العربية · Français · English",
+    "tools": "Outils"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Construisons votre prochaine pièce.",
+    "text": "Parlez-nous un peu de votre projet. Pour une question rapide, WhatsApp est le plus simple.",
+    "whatsapp": "Écrire sur WhatsApp",
+    "whatsappText": "Bonjour OKY WebCraft, j'aimerais parler d'un projet.",
+    "name": "Votre nom",
+    "email": "E-mail",
+    "service": "De quoi avez-vous besoin ?",
+    "message": "Message",
+    "send": "Envoyer le message",
+    "sending": "Envoi…",
+    "success": "Merci ! Votre message a bien été envoyé. Nous vous répondrons par e-mail.",
+    "failed": "Le message n'a pas pu être envoyé. Réessayez, ou écrivez-nous sur WhatsApp.",
+    "notConfigured": "Le formulaire n'est pas encore connecté. Écrivez-nous sur WhatsApp ou par e-mail.",
+    "errors": {
+      "name": "Veuillez indiquer votre nom.",
+      "email": "Veuillez saisir une adresse e-mail valide.",
+      "message": "Veuillez écrire au moins 10 caractères."
+    },
+    "options": {
+      "web": "Site web ou boutique en ligne",
+      "design": "Identité ou design",
+      "video": "Vidéo",
+      "care": "Suivi, hébergement ou corrections",
+      "other": "Autre chose"
+    },
+    "phoneLabel": "Téléphone",
+    "emailLabel": "E-mail",
+    "place": "Rabat, Maroc"
+  },
+  "footer": {
+    "rights": "© {{year}} OKY WebCraft. Rabat, Maroc.",
+    "legal": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "social": "Réseaux sociaux"
+  },
+  "legal": {
+    "back": "Retour à l'accueil",
+    "onPage": "Sur cette page",
+    "updated": "Dernière mise à jour : {{date}}",
+    "label": "Légal",
+    "also": "Voir aussi :",
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "summary": "En bref : nous gardons ce que vous nous envoyez, l'utilisons pour vous répondre, et le supprimons sur simple demande.",
+      "sections": [
+        { "id": "collect", "title": "Ce que nous recevons", "body": ["Quand vous envoyez le formulaire, nous recevons votre nom, votre e-mail, le service choisi et votre message. Le site n'a pas de comptes et ne prend aucun paiement."] },
+        { "id": "use", "title": "Comment nous l'utilisons", "body": ["Uniquement pour répondre à votre message et, si vous travaillez avec nous, pour réaliser votre projet. Nous ne vendons jamais vos données et ne les utilisons pas pour la publicité."] },
+        { "id": "services", "title": "Services utilisés", "body": ["Formspree transmet les messages du formulaire à notre boîte e-mail.", "Vercel héberge le site et compte les visites avec Vercel Web Analytics, sans cookies.", "WhatsApp, seulement si vous choisissez de nous y écrire."] },
+        { "id": "rights", "title": "Vos droits", "body": ["Vous pouvez demander à voir, corriger ou supprimer vos données à tout moment en écrivant à okywebcraft@gmail.com."] },
+        { "id": "contact", "title": "Contact", "body": ["OKY WebCraft, Rabat, Maroc. E-mail : okywebcraft@gmail.com."] }
+      ]
+    },
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "summary": "En bref : nous fixons le travail par écrit d'abord, et ce que vous avez payé vous appartient.",
+      "sections": [
+        { "id": "scope", "title": "Devis et périmètre", "body": ["Chaque projet commence par un devis écrit qui précise le travail, le prix et les délais. Tout travail hors devis est convenu à part avant de commencer."] },
+        { "id": "payment", "title": "Paiement", "body": ["Les conditions de paiement figurent dans chaque devis. Les fichiers et accès sont remis une fois le paiement convenu effectué."] },
+        { "id": "ownership", "title": "Propriété", "body": ["Une fois payés, les designs, le code et les fichiers réalisés pour vous vous appartiennent. Les polices, extensions et photos d'autres fournisseurs gardent leurs propres licences."] },
+        { "id": "content", "title": "Vos contenus", "body": ["Vous confirmez que les textes, logos et photos fournis vous appartiennent ou que vous avez le droit de les utiliser."] },
+        { "id": "liability", "title": "Responsabilité", "body": ["Nous faisons de notre mieux pour que votre site fonctionne, mais ne pouvons être tenus responsables des pannes des hébergeurs ou des services tiers."] },
+        { "id": "contact", "title": "Contact", "body": ["Questions sur ces conditions : okywebcraft@gmail.com."] }
+      ]
+    }
+  },
+  "notFound": {
+    "title": "Cette page n'existe pas.",
+    "back": "Retour à l'accueil"
+  }
+}
