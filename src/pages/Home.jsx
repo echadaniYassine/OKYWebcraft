@@ -1,6 +1,7 @@
 import Hero from '../sections/Hero'
 import Services from '../sections/Services'
 import Work from '../sections/Work'
+import Process from '../sections/Process'
 
 export default function Home() {
   return (
@@ -8,6 +9,7 @@ export default function Home() {
       <Hero />
       <Services />
       <Work />
+      <Process />
     </>
   )
 }
