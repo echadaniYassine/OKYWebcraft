@@ -27,7 +27,16 @@
     "seeWork": "Voir les réalisations",
     "tileWeb": "Web",
     "tileBrand": "Marque",
-    "tileVideo": "Vidéo"
+    "tileVideo": "Vidéo",
+    "make": "Nous créons",
+    "words": [
+      "des sites web",
+      "des boutiques",
+      "des marques",
+      "des reels",
+      "des applis web"
+    ],
+    "scroll": "Défiler"
   },
   "services": {
     "eyebrow": "Services",

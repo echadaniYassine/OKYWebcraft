@@ -27,7 +27,16 @@
     "seeWork": "See the work",
     "tileWeb": "Web",
     "tileBrand": "Brand",
-    "tileVideo": "Video"
+    "tileVideo": "Video",
+    "make": "We make",
+    "words": [
+      "websites",
+      "online stores",
+      "brands",
+      "reels",
+      "web apps"
+    ],
+    "scroll": "Scroll"
   },
   "services": {
     "eyebrow": "Services",

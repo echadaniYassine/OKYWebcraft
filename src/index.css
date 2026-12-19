@@ -87,18 +87,6 @@
   }
 }
 
-/* Hero tiles settle in one after another, like tiles being laid */
-@keyframes tile-in {
-  from {
-    opacity: 0;
-    transform: translateY(12px) scale(0.96);
-  }
-}
-.tile-in {
-  animation: tile-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
-  animation-delay: calc(var(--i, 0) * 70ms);
-}
-
 /* Arabic: Syne has no Arabic glyphs, so headings fall back to Plex Arabic.
    Give them room to breathe and never space letters, which breaks joining. */
 :lang(ar) {
@@ -113,4 +101,13 @@
 :lang(ar) h3,
 :lang(ar) .font-display {
   line-height: 1.35;
+}
+
+@keyframes scroll-cue {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(200%);
+  }
 }
