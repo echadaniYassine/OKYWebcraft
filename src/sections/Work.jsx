@@ -1,8 +1,9 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import SectionHeading from '../components/SectionHeading'
 import WorkImage from '../components/WorkImage'
-import { CloseIcon } from '../components/icons'
+import { CloseIcon, PlusIcon } from '../components/icons'
+import { gsap, prefersReducedMotion } from '../lib/motion'
 import { WORK, WORK_FILTERS } from '../data/work'
 
 function WorkDialog({ item, onClose }) {
@@ -60,44 +61,77 @@ function WorkDialog({ item, onClose }) {
   )
 }
 
-function WorkCard({ item, onOpen, wide }) {
+function WorkCard({ item, index, onOpen }) {
   const { t } = useTranslation()
   const copy = t(`work.items.${item.id}`)
+  const tall = item.category === 'poster' || item.id === 'reel' || item.category === 'brand'
   return (
-    <li className={wide ? 'sm:col-span-2' : ''}>
+    <li data-work-card className={`shrink-0 snap-start ${tall ? 'w-[72vw] sm:w-[22rem] lg:w-[24rem]' : 'w-[86vw] sm:w-[34rem] lg:w-[44rem]'}`}>
       <button type="button" onClick={() => onOpen(item)} className="group block w-full text-start">
-        <div className="relative overflow-hidden rounded-md bg-surface">
+        <div className="relative h-[58vh] max-h-[34rem] min-h-80 overflow-hidden rounded-xl bg-surface">
           <WorkImage
             image={item.image}
             alt=""
-            sizes={wide ? '(min-width: 1024px) 800px, 100vw' : '(min-width: 1024px) 400px, (min-width: 640px) 50vw, 100vw'}
-            className="h-72 w-full object-cover transition-transform duration-500 group-hover:scale-[1.03] md:h-96"
+            sizes={tall ? '(min-width: 1024px) 384px, 72vw' : '(min-width: 1024px) 704px, 86vw'}
+            className="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
             style={{ objectPosition: item.position }}
           />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink/90 via-ink/25 via-35% to-transparent transition-opacity duration-500" />
+          <span className="font-display absolute start-4 top-4 rounded-full bg-ink/70 px-2.5 py-1 text-xs font-bold text-sand backdrop-blur">{String(index + 1).padStart(2, '0')}</span>
           {item.sample && (
-            <span className="absolute start-3 top-3 rounded-lg bg-ink px-3 py-1.5 text-xs font-semibold text-sand">
-              {t('work.sample')}
-            </span>
+            <span className="absolute end-4 top-4 rounded-full bg-saffron px-3 py-1.5 text-xs font-bold text-ink">{t('work.sample')}</span>
           )}
+          <span className="absolute inset-x-5 bottom-5 flex items-end justify-between gap-4 text-sand">
+            <span>
+              <span className="block text-sm text-sand/80">{copy.kind}</span>
+              <strong className="font-display block text-2xl font-bold md:text-3xl">{copy.title}</strong>
+            </span>
+            <span className="flex size-12 shrink-0 translate-y-2 items-center justify-center rounded-full bg-saffron text-ink opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
+              <PlusIcon />
+            </span>
+          </span>
         </div>
-        <span className="flex justify-between gap-3 pt-3 text-[15px]">
-          <strong className="font-semibold">{copy.title}</strong>
-          <span className="text-muted">{copy.kind}</span>
-        </span>
       </button>
     </li>
   )
 }
 
 export default function Work() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const [filter, setFilter] = useState('all')
   const [selected, setSelected] = useState(null)
+  const section = useRef(null)
+  const track = useRef(null)
   const items = filter === 'all' ? WORK : WORK.filter((w) => w.category === filter)
 
+  /* Desktop: the section pins and the row of work slides sideways as you scroll. */
+  useLayoutEffect(() => {
+    if (prefersReducedMotion() || typeof window.IntersectionObserver === 'undefined') return
+    const mm = gsap.matchMedia()
+    mm.add('(min-width: 1024px)', () => {
+      const el = track.current
+      const rtl = document.documentElement.dir === 'rtl'
+      const distance = () => Math.max(0, el.scrollWidth - el.clientWidth)
+      const tween = gsap.to(el, {
+        x: () => (rtl ? distance() : -distance()),
+        ease: 'none',
+        scrollTrigger: {
+          trigger: section.current,
+          start: 'top top',
+          end: () => `+=${distance()}`,
+          pin: true,
+          scrub: 0.6,
+          invalidateOnRefresh: true,
+        },
+      })
+      return () => tween.scrollTrigger?.kill()
+    })
+    return () => mm.revert()
+  }, [filter, i18n.resolvedLanguage])
+
   return (
-    <section id="work" aria-labelledby="work-title" className="mx-auto max-w-7xl px-5 py-20 md:px-8 md:py-28">
-      <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
+    <section id="work" ref={section} aria-labelledby="work-title" className="overflow-hidden py-20 md:py-24 lg:flex lg:min-h-svh lg:flex-col lg:justify-center lg:py-16">
+      <div className="mx-auto mb-10 flex w-full max-w-7xl flex-wrap items-end justify-between gap-6 px-5 md:px-8">
         <SectionHeading id="work-title" eyebrow={t('work.eyebrow')} title={t('work.title')} />
         <div role="group" aria-label={t('work.filter')} className="flex flex-wrap gap-2">
           {WORK_FILTERS.map((f) => (
@@ -106,7 +140,7 @@ export default function Work() {
               type="button"
               aria-pressed={filter === f}
               onClick={() => setFilter(f)}
-              className={`min-h-11 rounded-xl border-2 px-4 font-semibold transition-colors ${
+              className={`min-h-11 rounded-full border-2 px-5 font-semibold transition-colors ${
                 filter === f ? 'border-fg bg-fg text-bg' : 'border-line hover:border-fg'
               }`}
             >
@@ -115,9 +149,12 @@ export default function Work() {
           ))}
         </div>
       </div>
-      <ul className="grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+      <ul
+        ref={track}
+        className="flex snap-x snap-mandatory gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] md:px-8 lg:snap-none lg:overflow-visible lg:ps-[max(2rem,calc((100vw-80rem)/2+2rem))]"
+      >
         {items.map((item, i) => (
-          <WorkCard key={item.id} item={item} onOpen={setSelected} wide={filter === 'all' && i === 0} />
+          <WorkCard key={item.id} item={item} index={i} onOpen={setSelected} />
         ))}
       </ul>
       <WorkDialog item={selected} onClose={() => setSelected(null)} />
