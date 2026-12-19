@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { Outlet, useLocation } from 'react-router'
 import { useTranslation } from 'react-i18next'
+import { Analytics } from '@vercel/analytics/react'
 import { useTheme } from '../hooks/useTheme'
 import Header from './Header'
 import Footer from './Footer'
@@ -34,6 +35,7 @@ export default function Layout() {
         <Outlet />
       </main>
       <Footer />
+      <Analytics />
     </>
   )
 }
