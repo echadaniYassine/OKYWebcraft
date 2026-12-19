@@ -105,7 +105,7 @@ export default function Contact() {
           </ul>
         </div>
 
-        <form noValidate onSubmit={onSubmit} className="grid gap-4 sm:grid-cols-2" aria-describedby="contact-status">
+        <form data-reveal noValidate onSubmit={onSubmit} className="grid gap-4 sm:grid-cols-2" aria-describedby="contact-status">
           <Field id="contact-name" label={t('contact.name')} error={errors.name && t(errors.name)}>
             <input id="contact-name" name="name" autoComplete="name" value={values.name} onChange={update}
               aria-invalid={Boolean(errors.name)} aria-describedby={describe('name')} className={input} />

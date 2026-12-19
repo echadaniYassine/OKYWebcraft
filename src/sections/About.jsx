@@ -23,7 +23,7 @@ export default function About() {
         </div>
         <div className="grid grid-cols-2 gap-3">
           {points.map((p) => (
-            <div key={p.title} className="rounded-md bg-ink p-6 text-sand dark:bg-surface">
+            <div key={p.title} data-reveal className="rounded-md bg-ink p-6 text-sand transition-transform duration-500 hover:-translate-y-1.5 hover:-rotate-1 dark:bg-surface">
               <p className="font-display text-xl font-bold text-saffron-bright">{p.title}</p>
               <p className="mt-2 text-sm leading-relaxed">{p.text}</p>
             </div>

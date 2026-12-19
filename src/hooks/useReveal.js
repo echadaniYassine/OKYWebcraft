@@ -5,6 +5,7 @@ import { gsap, ScrollTrigger, prefersReducedMotion } from '../lib/motion'
   Animates, inside `scope`:
   - [data-reveal]       fade and rise into view
   - [data-split] .word  words slide up from a mask
+  - [data-draw]         a line that grows with the scroll
   Re-runs when `key` changes (for example the language).
 */
 export function useReveal(scope, key) {
@@ -26,6 +27,13 @@ export function useReveal(scope, key) {
           stagger: 0.06,
           scrollTrigger: { trigger: el, start: 'top 90%', once: true },
         })
+      })
+      gsap.utils.toArray('[data-draw]').forEach((el) => {
+        gsap.fromTo(
+          el,
+          { scaleX: 0 },
+          { scaleX: 1, ease: 'none', scrollTrigger: { trigger: el.parentElement, start: 'top 80%', end: 'bottom 60%', scrub: 0.5 } },
+        )
       })
     }, scope)
     ScrollTrigger.refresh()
