@@ -1,0 +1,88 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/syne/wght.css';
+@import '@fontsource/ibm-plex-sans-arabic/400.css';
+@import '@fontsource/ibm-plex-sans-arabic/500.css';
+@import '@fontsource/ibm-plex-sans-arabic/600.css';
+@import '@fontsource/ibm-plex-sans-arabic/700.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Brand palette: fixed values, the same in both themes */
+@theme {
+  --font-display: 'Syne Variable', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  --font-sans: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+
+  --color-sand: #fbf6ec;
+  --color-tile: #f1e4c8;
+  --color-ink: #1c1610;
+  --color-ink-soft: #2a2118;
+  --color-saffron: #e3a008;
+  --color-saffron-bright: #f2b53a;
+  --color-ochre: #8a5a00;
+  --color-henna: #7a3e1d;
+
+  --breakpoint-xs: 26rem;
+}
+
+/* Theme roles: switch with the .dark class on <html> */
+:root {
+  --bg: #fbf6ec;
+  --fg: #1c1610;
+  --muted: #5a4d3b;
+  --surface: #f1e4c8;
+  --line: #e6dcc8;
+  --accent: #e3a008;
+  --accent-text: #8a5a00;
+  --field: #ffffff;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #17120c;
+  --fg: #f5ebda;
+  --muted: #cbbda4;
+  --surface: #241c13;
+  --line: #3a2f22;
+  --accent: #f2b53a;
+  --accent-text: #f2b53a;
+  --field: #1f1810;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-surface: var(--surface);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-text: var(--accent-text);
+  --color-field: var(--field);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-bg text-fg font-sans antialiased;
+  }
+  :focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
