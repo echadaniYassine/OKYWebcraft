@@ -3,6 +3,7 @@ import Services from '../sections/Services'
 import Work from '../sections/Work'
 import Process from '../sections/Process'
 import About from '../sections/About'
+import Contact from '../sections/Contact'
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <Work />
       <Process />
       <About />
+      <Contact />
     </>
   )
 }
