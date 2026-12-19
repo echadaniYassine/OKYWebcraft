@@ -151,7 +151,7 @@ export default function Work() {
       </div>
       <ul
         ref={track}
-        className="flex snap-x snap-mandatory gap-5 overflow-x-auto px-5 pb-4 [scrollbar-width:none] md:px-8 lg:snap-none lg:overflow-visible lg:ps-[max(2rem,calc((100vw-80rem)/2+2rem))]"
+        className="flex snap-x snap-mandatory scroll-ps-5 gap-5 overflow-x-auto px-5 md:scroll-ps-8 pb-4 [scrollbar-width:none] md:px-8 lg:snap-none lg:overflow-visible lg:ps-[max(2rem,calc((100vw-80rem)/2+2rem))]"
       >
         {items.map((item, i) => (
           <WorkCard key={item.id} item={item} index={i} onOpen={setSelected} />

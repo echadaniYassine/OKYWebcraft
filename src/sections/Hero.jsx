@@ -23,9 +23,10 @@ export default function Hero() {
     if (prefersReducedMotion() || typeof window.IntersectionObserver === 'undefined') return
     const ctx = gsap.context(() => {
       const tl = gsap.timeline({ defaults: { ease: 'power4.out' } })
-      tl.from('[data-hero-eyebrow]', { y: 20, opacity: 0, duration: 0.7 })
-        .from('[data-hero-title] .word > span', { yPercent: 115, duration: 1.1, stagger: 0.07 }, '-=0.4')
-        .from('[data-hero-fade]', { y: 24, opacity: 0, duration: 0.8, stagger: 0.1 }, '-=0.7')
+      // The text stays painted from the first frame (it only slides), so the page shows content right away.
+      tl.from('[data-hero-eyebrow]', { y: 20, duration: 0.6 })
+        .from('[data-hero-title] .word > span', { yPercent: 115, duration: 1, stagger: 0.05 }, 0)
+        .from('[data-hero-fade]', { y: 28, duration: 0.9, stagger: 0.08 }, 0.15)
         .from('[data-float]', { y: 80, opacity: 0, rotate: 0, duration: 1.2, stagger: 0.12 }, '-=1')
 
       gsap.to('[data-hero-content]', {
